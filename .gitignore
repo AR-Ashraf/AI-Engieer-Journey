@@ -1,0 +1,57 @@
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*api_key*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.Python
+*.egg-info/
+build/
+dist/
+
+# uv / venv
+.venv/
+venv/
+env/
+uv.lock.bak
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# VS Code / Cursor
+.vscode/
+.idea/
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Data / model artifacts (often large, don't belong in git)
+data/raw/
+data/processed/
+*.csv
+*.parquet
+!sample_data/**/*.csv
+models/
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.bin
+
+# Logs / cache
+*.log
+logs/
+.cache/
+.pytest_cache/
+
+# Ollama local model blobs (if stored in-repo by mistake)
+.ollama/
