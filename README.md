@@ -112,7 +112,7 @@ Full week-by-week breakdown (exact courses, videos, and deliverables per week) i
 
 | Week | Theme | Build & ship | Status |
 |---|---|---|---|
-| 01 | Dev setup + linear algebra | Notebook comparing 3 LLM APIs (output/tokens/cost/latency) | 🔄 In progress |
+| 01 | Dev setup + linear algebra | Notebook comparing 3 LLM APIs (output/tokens/cost/latency) | ✅ Done |
 | 02 | Calculus/stats + Kaggle refresh | EDA notebook + scikit-learn baseline classifier | ⬜ Not started |
 | 03 | Neural nets from scratch | micrograd notebook + backprop notes | ⬜ Not started |
 | 04 | CNNs, fast.ai | Image classifier deployed to HF Spaces | ⬜ Not started |
